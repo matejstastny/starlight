@@ -5,6 +5,7 @@
 <!-- GITHUB_TAGS_START -->
 
 [![Fabric](https://img.shields.io/badge/Fabric-0.19.5-blueviolet?logo=fabric&logoColor=white)](https://fabricmc.net/) [![Minecraft](https://img.shields.io/badge/Minecraft-26.2-green?logo=minecraft)](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-2) [![Modrinth](https://img.shields.io/badge/Modrinth-Published-5da545?logo=modrinth&logoColor=white)](https://modrinth.com/modpack/starlightmodpack) [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/matejstastny/starlight)
+
 <!-- GITHUB_TAGS_END -->
 
 A lightweight, dark themed **Fabric** modpack focused on performance, technical play, and subtle quality‑of‑life improvements. It includes mods like `litematica` or `carpet`, a lot of optimalization mods, bringing Minecraft from `30 fps` to around `300 fps` on my _Macbook M2 Air_, while not loosing quality.

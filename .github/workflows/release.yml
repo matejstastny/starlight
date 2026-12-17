@@ -74,19 +74,19 @@ jobs:
             dist/*.mrpack
             dist/*.zip
 
-      - name: Publish to Modrinth
-        uses: Kir-Antipov/mc-publish@v3.3
-        with:
-          modrinth-id: kWqlGiOE
-          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          files: dist/*.mrpack
+    #   - name: Publish to Modrinth
+    #     uses: Kir-Antipov/mc-publish@v3.3
+    #     with:
+    #       modrinth-id: kWqlGiOE
+    #       modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+    #       files: dist/*.mrpack
 
-          name: Starlight ${{ steps.validate.outputs.version }} for MC ${{ steps.validate.outputs.minecraft }}
-          version: ${{ steps.release_tag.outputs.tag }}
-          version-type: release
-          changelog: ${{ steps.changelog.outputs.notes }}
+    #       name: Starlight ${{ steps.validate.outputs.version }} for MC ${{ steps.validate.outputs.minecraft }}
+    #       version: ${{ steps.release_tag.outputs.tag }}
+    #       version-type: release
+    #       changelog: ${{ steps.changelog.outputs.notes }}
 
-          loaders: fabric
-          game-versions: ${{ steps.validate.outputs.minecraft }}
-          game-version-filter: none
-          fail-mode: fail
+    #       loaders: fabric
+    #       game-versions: ${{ steps.validate.outputs.minecraft }}
+    #       game-version-filter: none
+    #       fail-mode: fail
